@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA CHAIN</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #040712;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      -webkit-user-select: none;
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    #arena {
+      display: block;
+      width: min(100vw, 177.7778vh);
+      height: min(100vh, 56.25vw);
+      max-width: 100vw;
+      max-height: 100vh;
+      background: #050918;
+      cursor: crosshair;
+      touch-action: none;
+    }
+    #arena.playing {
+      cursor: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="arena" width="1280" height="720" aria-label="NOVA CHAIN arcade arena"></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
